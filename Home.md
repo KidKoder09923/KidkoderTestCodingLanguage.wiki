@@ -1,1 +1,1 @@
-Welcome to the TCL wiki! Here you can learn how to code in TCL
+Welcome to the TCL wiki! Here you can learn how to code in TCL. TCL is a coding language meant for beginners and is solely created in Java.
